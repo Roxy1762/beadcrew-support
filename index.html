@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拼豆团支持 · BeadCrew Support</title>
+<meta name="description" content="拼豆团常见问题、反馈入口与隐私政策。Help, feedback and privacy information for BeadCrew.">
+<style>
+:root {color-scheme:light dark;--ink:#35252a;--bg:#fffaf6;--card:white;--accent:#a73222;--line:#eadeda}
+* {box-sizing:border-box}
+body {margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main {max-width:720px;margin:auto;padding:30px 22px 72px}
+nav {display:flex;align-items:center;gap:12px}
+nav a:first-of-type {margin-inline-start:auto}
+.logo {display:grid;grid-template-columns:repeat(3,10px);gap:3px}
+.logo b {aspect-ratio:1;border-radius:3px;background:#ed7059}
+.logo b:nth-child(3n+1) {background:#499f98}
+.logo b:nth-child(5) {background:#ffbb54}
+h1 {font-size:clamp(28px,6vw,38px);line-height:1.25;margin-top:38px}
+h2 {font-size:21px;margin:32px 0 10px}
+a {color:var(--accent);text-underline-offset:4px}
+details {padding:16px 0;border-top:1px solid var(--line)}
+summary {font-weight:600;cursor:pointer}
+.contact {background:var(--card);padding:20px 22px;border-radius:18px;border:1px solid var(--line)}
+.contact h2 {margin:0}
+footer {margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+@media(prefers-color-scheme:dark) { :root {--bg:#201b1c;--ink:#fff9f5;--card:#30292b;--accent:#ffad9f;--line:#4f4245} }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Language"><span class="logo" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span><strong>BeadCrew</strong><a href="?lang=zh">中文</a><a href="?lang=en">English</a></nav>
+<article lang="zh-Hans">
+<h1>拼豆团使用帮助</h1>
+<section class="contact"><h2>联系开发者</h2>
+<p>请通过 GitHub Issues 描述遇到的问题、复现步骤、设备型号和系统版本。提交需要 GitHub 账号，查看帮助无需登录。</p>
+<p><strong>留言公开可见。</strong>请勿附上照片、图纸原件、私人链接、账号或个人信息。</p>
+<a href="https://github.com/Roxy1762/beadcrew-support/issues/new">提交问题</a> · <a href="https://github.com/Roxy1762/beadcrew-support/issues">查看回复</a></section>
+<h2>常见问题</h2>
+<details open><summary>怎样制作第一张图纸？</summary><p>从新建页选择一张照片或空白画布。选定底板、豆子尺寸和色卡后生成图纸。在图纸库中打开作品即可修改、预览和记录拼搭进度。</p></details>
+<details><summary>为什么无法从链接导入？</summary><p>请使用无需登录的公开 HTTPS 链接。部分页面不允许读取图片。请在有权使用的前提下，改从系统照片选择器导入。</p></details>
+<details><summary>换设备后找不到图纸怎么办？</summary><p>在两台设备上确认 Apple 账户一致，并在拼豆团设置里检查 iCloud 同步状态。请保留原设备上的副本，可先导出 .dangopd 文件备份。关闭同步不会删除已有的云端副本。</p></details>
+<details><summary>如何修改授权或清除图纸？</summary><p>相机与相册权限可在系统设置中更改。长按图纸卡片即可删除。同步期间删除会影响其他设备，请提前备份。</p></details>
+<footer><a href="privacy.html?lang=zh">隐私政策</a> · 页面由 GitHub Pages 托管，GitHub 出于安全目的记录访问者 IP。</footer>
+</article>
+<article lang="en">
+<h1>BeadCrew Support</h1>
+<section class="contact"><h2>Contact the developer</h2>
+<p>Tell us what happened, how to reproduce it, your device model and iOS version. A GitHub account is needed to post an issue. You can read this page without signing in.</p>
+<p><strong>Issues are public.</strong> Please leave out photos, patterns, private links, credentials and personal details.</p>
+<a href="https://github.com/Roxy1762/beadcrew-support/issues/new">Report a problem</a> · <a href="https://github.com/Roxy1762/beadcrew-support/issues">View replies</a></section>
+<h2>Common questions</h2>
+<details open><summary>How do I create a pattern?</summary><p>Start with a photo or blank canvas. Choose a board, bead size and palette. Open the saved pattern in your library to edit it, preview the result or track your progress.</p></details>
+<details><summary>Why did link import fail?</summary><p>Use a public HTTPS link that requires no login. Some sites restrict image access. If you have permission to use an image, you can select it from Photos instead.</p></details>
+<details><summary>Where are my patterns on my other device?</summary><p>Check that both devices use the same Apple Account and review iCloud sync in BeadCrew settings. Keep your original copy and export a .dangopd backup first. Disabling sync leaves existing cloud copies in place.</p></details>
+<details><summary>How do I change permissions or delete a pattern?</summary><p>Manage camera and photo permissions in system settings. Touch and hold a card in your library to delete a pattern. Back up your work first as deletions can sync across devices.</p></details>
+<footer><a href="privacy.html?lang=en">Privacy Policy</a> · Hosted by GitHub Pages. GitHub logs visitors’ IP addresses for security.</footer>
+</article>
+</main>
+<script>
+const lang = (new URLSearchParams(location.search).get('lang') || navigator.language).toLowerCase().startsWith('zh') ? 'zh-Hans' : 'en';
+document.documentElement.lang = lang;
+document.querySelectorAll('article').forEach(section => section.hidden = section.lang !== lang);
+</script>
+</body>
+</html>
