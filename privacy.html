@@ -80,9 +80,8 @@
       <tr><td>制作进度</td><td>记录已完成的格子</td><td>设备本地；启用同步后为你的 iCloud 私有数据库</td><td>否</td></tr>
       <tr><td>你选择或拍摄的图片</td><td>在设备上完成主体识别、像素化与颜色匹配</td><td>在设备上处理。部分图纸保留缩小副本，随图纸同步</td><td>否</td></tr>
       <tr><td>应用设置</td><td>保存外观、语言、色卡、网格等偏好</td><td>设备本地</td><td>否</td></tr>
-      <tr><td>你主动粘贴的网页链接</td><td>从该网页列出可导入的图片</td><td>不保存</td><td>否</td></tr>
     </tbody></table></div>
-    <p>本 App 不收集姓名、联系方式、身份信息、精确位置、通讯录、健康数据、广告标识符、设备指纹、使用行为统计或崩溃报告。除你主动使用“从链接导入”外，本 App 不读取剪贴板。</p>
+    <p>本 App 不收集姓名、联系方式、身份信息、精确位置、通讯录、健康数据、广告标识符、设备指纹、使用行为统计或崩溃报告。本版本通过系统照片选择器支持单张和批量导入，不自动读取剪贴板。</p>
 
     <h2 id="zh-storage">3. 本地存储与 iCloud</h2>
     <h3>3.1 本地存储</h3>
@@ -95,17 +94,16 @@
       <li><strong>相册读取：</strong>通过系统照片选择器接收你选中的图片，不申请读取整个相册。</li>
       <li><strong>相册写入：</strong>仅在你要求保存 AR 预览照片时使用。</li>
       <li><strong>相机：</strong>仅在你拍摄图片或使用 AR 预览时使用。</li>
-      <li><strong>网络：</strong>用于你主动发起的链接导入，以及已开启的 iCloud 同步。</li>
+      <li><strong>网络：</strong>用于启用后的 iCloud 同步。系统可能需要从 iCloud 照片下载你选中的图片。打开在线帮助或隐私政策时，浏览器会访问对应网站。</li>
     </ul>
     <p>权限仅在相应功能需要时请求。拒绝权限只会影响对应功能，你仍可使用其他功能。你可以随时在 iOS“设置”中更改授权。</p>
 
     <h2 id="zh-network">5. 网络请求与第三方服务</h2>
     <p>本 App 未集成广告、分析、归因、用户追踪或第三方崩溃报告 SDK，也不运营用于接收个人数据的服务器。</p>
-    <p>点击读取链接后，App 会访问你提供的网页、重定向目标和图片服务器，下载图片以展示候选缩略图。选择动态加载时，网页还可运行脚本、加载第三方资源。相关网站可以获得请求的网址（包括查询参数）、IP 地址、时间和浏览器信息，适用其各自的隐私政策。请勿粘贴带登录凭证的链接。App 不会向这些网站发送你的本地图纸或照片。</p>
-    <p>启用 iCloud 同步时，Apple 作为云服务提供方处理相应数据。除此之外，本 App 不向第三方披露或出售个人信息。</p>
+    <p>开启同步后，Apple 作为云服务提供方处理相应数据。通过系统分享菜单导出时，文件将交给你选择的 App 或接收方。请先检查内容和接收方。本 App 不出售个人信息。</p>
 
     <h2 id="zh-retention">6. 数据保留与删除</h2>
-    <p>开发者不持有你的数据，因此不存在开发者侧的数据保留期限。你可以：</p>
+    <p>开发者不保存你的图纸或照片。你可以通过以下方式管理数据。</p>
     <ul><li>在图纸库中删除单张图纸；</li><li>卸载本 App，以删除设备沙盒中的本地数据；</li><li>在 iOS“设置 → 你的姓名 → iCloud → 管理账户存储空间”中管理或删除已同步的 iCloud 数据。</li></ul>
     <p>关闭同步不会删除已上传的副本。同步期间删除图纸会影响其他同步设备。导出或保存到相册的文件由你在相应位置管理。删除前请先备份。</p>
 
@@ -144,25 +142,23 @@
       <tr><td>Build progress</td><td>Remember completed cells</td><td>On device; your private iCloud database if Sync is enabled</td><td>No</td></tr>
       <tr><td>Selected or captured images</td><td>On-device subject detection, pixelation, and colour matching</td><td>Processed on device. Reduced copies can be saved and synced with patterns</td><td>No</td></tr>
       <tr><td>App preferences</td><td>Remember appearance, language, palette, and grid settings</td><td>On device</td><td>No</td></tr>
-      <tr><td>A web link you submit</td><td>List images available on that page for import</td><td>Not retained</td><td>No</td></tr>
     </tbody></table></div>
-    <p>The App does not collect names, contact details, identifiers, precise location, contacts, health information, advertising identifiers, device fingerprints, usage analytics, or crash reports. It does not read the clipboard except when you explicitly use the paste action for Import from Link.</p>
+    <p>The App does not collect names, contact details, identifiers, precise location, contacts, health information, advertising identifiers, device fingerprints, usage analytics, or crash reports. This version uses the system photo picker for individual and batch imports. It does not automatically read the clipboard.</p>
 
     <h2 id="en-storage">3. Local storage and iCloud</h2>
     <h3>3.1 Local storage</h3><p>By default, patterns and progress are stored in the App's sandbox on your device. The developer cannot access this data remotely.</p>
-    <h3>3.2 iCloud Sync</h3><p>When sync is on and iCloud is available, your patterns, progress, thumbnails and saved reduced images is stored through Apple CloudKit in the private database of your Apple Account so it can sync across your devices. The developer cannot query, export, or delete content in that private database. This processing is governed by the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a> and applicable iCloud terms.</p>
+    <h3>3.2 iCloud Sync</h3><p>When sync is on and iCloud is available, your patterns, progress, thumbnails and saved reduced images are stored in your private Apple CloudKit database to sync across your devices. The developer cannot query, export, or delete content in that private database. This processing is governed by the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a> and applicable iCloud terms.</p>
 
     <h2 id="en-permissions">4. System permissions</h2>
-    <ul><li><strong>Photos — Read:</strong> the system picker shares the images you select without granting full library access.</li><li><strong>Photos — Add:</strong> used only when you ask to save an AR preview image.</li><li><strong>Camera:</strong> used only when you capture an image or use AR preview.</li><li><strong>Network:</strong> used for an Import from Link request you initiate and for iCloud Sync when enabled.</li></ul>
+    <ul><li><strong>Photos — Read:</strong> the system picker shares the images you select without granting full library access.</li><li><strong>Photos — Add:</strong> used only when you ask to save an AR preview image.</li><li><strong>Camera:</strong> used only when you capture an image or use AR preview.</li><li><strong>Network:</strong> used for iCloud Sync when enabled. Photos may need to download selected images from iCloud. Your browser connects to the website when you open online help or the online privacy policy.</li></ul>
     <p>Permissions are requested only when the related feature needs them. Declining a permission affects only that feature. You may change permissions at any time in iOS Settings.</p>
 
     <h2 id="en-network">5. Network requests and third parties</h2>
     <p>The App includes no advertising, analytics, attribution, tracking, or third-party crash-reporting SDK, and the developer operates no server that receives personal data.</p>
-    <p>When you request a link import, the app contacts the page, redirects and image servers to download preview images. Choosing dynamic loading lets the page run scripts and load third-party resources. These sites can receive the requested URL including query parameters, IP address, time and browser information under their own privacy policies. Avoid links containing credentials. The app does not send your local photos or patterns to these sites.</p>
-    <p>If you enable iCloud Sync, Apple processes the corresponding data as the cloud-service provider. The App otherwise does not disclose or sell personal information to third parties.</p>
+    <p>Apple processes the corresponding data when iCloud Sync is enabled. When you share a file, the system delivers it to the app or recipient you choose. Check its contents and destination before sharing. The App does not sell personal information.</p>
 
     <h2 id="en-retention">6. Retention and deletion</h2>
-    <p>The developer does not hold your data and therefore has no developer-side retention period. You can:</p>
+    <p>The developer retains no copies of your patterns or photos. To manage this data, you can</p>
     <ul><li>delete an individual pattern in the pattern library;</li><li>uninstall the App to remove local data in its device sandbox; and</li><li>manage or delete synced data under iOS Settings → [your name] → iCloud → Manage Account Storage.</li></ul>
     <p>Turning sync off does not delete existing cloud copies. Deletion while syncing affects other synced devices. Manage exported files and saved AR photos at their destinations. Back up your work before deleting it.</p>
 
