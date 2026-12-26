@@ -78,6 +78,7 @@
     <div class="table-wrap"><table><thead><tr><th>信息</th><th>用途</th><th>存储位置</th><th>传输给开发者</th></tr></thead><tbody>
       <tr><td>图纸内容与缩略图</td><td>创建、编辑、预览和管理拼豆图纸</td><td>设备本地；启用同步后为你的 iCloud 私有数据库</td><td>否</td></tr>
       <tr><td>制作进度</td><td>记录已完成的格子</td><td>设备本地；启用同步后为你的 iCloud 私有数据库</td><td>否</td></tr>
+      <tr><td>豆仓数量与扣减记录</td><td>核对用量、生成补豆清单、按图纸标识防止重复扣减和支持撤销</td><td>设备本地，不参加图纸同步</td><td>否</td></tr>
       <tr><td>你选择或拍摄的图片</td><td>在设备上完成主体识别、像素化与颜色匹配</td><td>在设备上处理。部分图纸保留缩小副本，随图纸同步</td><td>否</td></tr>
       <tr><td>应用设置</td><td>保存外观、语言、色卡、网格等偏好</td><td>设备本地</td><td>否</td></tr>
     </tbody></table></div>
@@ -103,6 +104,7 @@
     <p>开启同步后，Apple 作为云服务提供方处理相应数据。通过系统分享菜单导出时，文件将交给你选择的 App 或接收方。请先检查内容和接收方。本 App 不出售个人信息。</p>
 
     <h2 id="zh-retention">6. 数据保留与删除</h2>
+    <p>可把单个豆号改为未盘点。扣减记录在本设备保留至撤销或删除 App。删除图纸不会自动返还库存，如需撤销请先在原图纸中操作。设备系统备份可能包含这些数据。只有你主动分享时，盘点或补豆清单才会通过系统分享菜单交给你选择的接收方。</p>
     <p>开发者不保存你的图纸或照片。你可以通过以下方式管理数据。</p>
     <ul><li>在图纸库中删除单张图纸；</li><li>卸载本 App，以删除设备沙盒中的本地数据；</li><li>在 iOS“设置 → 你的姓名 → iCloud → 管理账户存储空间”中管理或删除已同步的 iCloud 数据。</li></ul>
     <p>关闭同步不会删除已上传的副本。同步期间删除图纸会影响其他同步设备。导出或保存到相册的文件由你在相应位置管理。删除前请先备份。</p>
@@ -140,6 +142,7 @@
     <div class="table-wrap"><table><thead><tr><th>Information</th><th>Purpose</th><th>Storage</th><th>Sent to developer</th></tr></thead><tbody>
       <tr><td>Patterns and thumbnails</td><td>Create, edit, preview, and manage bead patterns</td><td>On device; your private iCloud database if Sync is enabled</td><td>No</td></tr>
       <tr><td>Build progress</td><td>Remember completed cells</td><td>On device; your private iCloud database if Sync is enabled</td><td>No</td></tr>
+      <tr><td>Bead counts and deductions</td><td>Check supplies, create restock lists and use the pattern ID to prevent and undo duplicate deductions</td><td>On device, excluded from pattern sync</td><td>No</td></tr>
       <tr><td>Selected or captured images</td><td>On-device subject detection, pixelation, and colour matching</td><td>Processed on device. Reduced copies can be saved and synced with patterns</td><td>No</td></tr>
       <tr><td>App preferences</td><td>Remember appearance, language, palette, and grid settings</td><td>On device</td><td>No</td></tr>
     </tbody></table></div>
@@ -158,6 +161,7 @@
     <p>Apple processes the corresponding data when iCloud Sync is enabled. When you share a file, the system delivers it to the app or recipient you choose. Check its contents and destination before sharing. The App does not sell personal information.</p>
 
     <h2 id="en-retention">6. Retention and deletion</h2>
+    <p>You can mark a code as uncounted. Deduction records remain on the device until you undo them or delete the app. If you need to return beads to stock, undo the deduction before deleting the pattern. Device backups may include these records. The system share sheet sends count and restock lists to a recipient you choose only when you initiate sharing.</p>
     <p>The developer retains no copies of your patterns or photos. To manage this data, you can</p>
     <ul><li>delete an individual pattern in the pattern library;</li><li>uninstall the App to remove local data in its device sandbox; and</li><li>manage or delete synced data under iOS Settings → [your name] → iCloud → Manage Account Storage.</li></ul>
     <p>Turning sync off does not delete existing cloud copies. Deletion while syncing affects other synced devices. Manage exported files and saved AR photos at their destinations. Back up your work before deleting it.</p>
